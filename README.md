@@ -9,7 +9,7 @@ Product engineer in Bengaluru with 4.5 years of shipping across backend and fron
 
 At work I build archival pipelines and search engines. On my own I ship small, quiet tools to real users. Strongest in **Go** and **Node.js**, and I own the UI in **Svelte** and **TypeScript** too.
 
-**Now:** search and web-page archival at Distill.io · shipping FocalReader · Labyrinth in public beta on iPhone, iPad and Apple Watch · rebuilding Spark in Scala to learn how it works.
+**Now:** search and web-page archival at Distill.io · shipping FocalReader · Labyrinth just out on the App Store for iPhone, iPad and Apple Watch · rebuilding Spark in Scala to learn how it works.
 
 ## Shipped
 
@@ -17,7 +17,7 @@ At work I build archival pipelines and search engines. On my own I ship small, q
 | --- | --- |
 | **[FocalReader](https://focalreader.com)**<br>[![Active readers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ffocalreader-pricing.ajitsoni000005.workers.dev%2Fstats&query=%24.total&label=active%20readers&color=0b7a5e&cacheSeconds=3600)](https://focalreader.com) | A reading spotlight for people with ADHD and dyslexia, on [Chrome](https://chromewebstore.google.com/detail/focalreader-%E2%80%93-adhd-focus/ccmkhgbcbcjmhmpeomaljbnlifdhgbjg) and [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/focalreader-adhd-focus-reader/). It dims the page around the paragraph you're on. Smart Window steps through a page from the keyboard, and Explain (AI) rewrites a dense paragraph in plain language. |
 | **[FocalTabs](https://chromewebstore.google.com/detail/focaltabs/ogcpbfooclilidipalggkblcggicndik)** | Chrome extension for time-aware tab management. Tabs you stop using cool into a group, snooze themselves and land in a searchable archive. |
-| **[Labyrinth: Steel & Wood](https://ajitsoni05.github.io/labyrinth/)**<br>[![TestFlight public beta](https://img.shields.io/badge/TestFlight-public%20beta-0D96F6?logo=apple&logoColor=white)](https://testflight.apple.com/join/ynHM7mc5) | The wooden tilt-maze toy for iPhone, iPad and Apple Watch. Deterministic rolling physics at 1,200 Hz, an autopilot that checks every level I designed can be won, and music the game composes itself. 46 levels and a Daily Maze. [Join the beta](https://testflight.apple.com/join/ynHM7mc5). |
+| **[Labyrinth: Steel & Wood](https://ajitsoni05.github.io/labyrinth/)**<br>[![Download on the App Store](https://img.shields.io/badge/App%20Store-download-0D96F6?logo=appstore&logoColor=white)](https://apps.apple.com/app/id6830882166) | The wooden tilt-maze toy for iPhone, iPad and Apple Watch. Deterministic rolling physics at 1,200 Hz, an autopilot that checks every level I designed can be won, and music the game composes itself. 46 levels and a Daily Maze. [Get it on the App Store](https://apps.apple.com/app/id6830882166). |
 
 ## Open source
 
